@@ -64,6 +64,35 @@ To download the dataset automatically from Kaggle:
    mv ~/Downloads/kaggle.json ~/.kaggle/ # Make sure the path to kaggle.json is correct
    ```
 
+## Branch Structure
+
+This repository organizes the project pipeline across multiple branches. Each branch contains a different component of the system:
+
+| Branch | Description |
+|--------|-------------|
+| **main** | Contains all code related to data preprocessing |
+| **Exploration** | Contains experimental codes, and data analysis |
+| **feature/m4-modeling** | Baseline machine learning and neural network models. |
+| **advanced-modeling** | Testing and evaluation code and results |
 
 
+### How to Access a Branch
+
+```bash
+# View all branches
+git branch -a
+
+# Switch to a specific branch
+git checkout branchname
+
+
+Direct Branch Links
+
+- main: https://github.com/HammyLA/cs156-exercise-project/tree/main
+
+- feature/m4-modeling: https://github.com/HammyLA/cs156-exercise-project/tree/feature/m4-modeling
+
+- Advanced-Modeling: https://github.com/HammyLA/cs156-exercise-project/tree/Advanced-Modeling
+
+- exploration: https://github.com/HammyLA/cs156-exercise-project/tree/exploration
 
